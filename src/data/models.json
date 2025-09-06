@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gpt-4",
+    "name": "GPT-4",
+    "description": "Most capable model for complex reasoning and creative tasks",
+    "provider": "OpenAI",
+    "maxTokens": 8192,
+    "capabilities": ["text-generation", "reasoning", "creative-writing", "code-generation"]
+  },
+  {
+    "id": "gpt-3.5-turbo",
+    "name": "GPT-3.5 Turbo",
+    "description": "Fast and efficient model for most tasks",
+    "provider": "OpenAI",
+    "maxTokens": 4096,
+    "capabilities": ["text-generation", "conversation", "code-generation"]
+  },
+  {
+    "id": "claude-3-opus",
+    "name": "Claude 3 Opus",
+    "description": "Anthropic's most powerful model for complex analysis",
+    "provider": "Anthropic",
+    "maxTokens": 200000,
+    "capabilities": ["text-generation", "analysis", "reasoning", "long-context"]
+  },
+  {
+    "id": "claude-3-sonnet",
+    "name": "Claude 3 Sonnet",
+    "description": "Balanced performance and speed for most use cases",
+    "provider": "Anthropic",
+    "maxTokens": 200000,
+    "capabilities": ["text-generation", "conversation", "analysis"]
+  },
+  {
+    "id": "gemini-pro",
+    "name": "Gemini Pro",
+    "description": "Google's advanced language model",
+    "provider": "Google",
+    "maxTokens": 30720,
+    "capabilities": ["text-generation", "multimodal", "reasoning"]
+  },
+  {
+    "id": "llama-2-70b",
+    "name": "Llama 2 70B",
+    "description": "Open source model with strong performance",
+    "provider": "Meta",
+    "maxTokens": 4096,
+    "capabilities": ["text-generation", "conversation", "code-generation"]
+  }
+]

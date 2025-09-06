@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Test styles to verify CSS is working */
+.test-red {
+  background-color: red;
+  color: white;
+  padding: 10px;
+}
+
+.test-blue {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+}
